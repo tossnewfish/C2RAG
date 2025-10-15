@@ -1,0 +1,86 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual Environment
+venv/
+env/
+ENV/
+.env
+web/node_modules
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+
+# Project specific
+results/
+*.log
+logs/
+temp/
+temp_*
+data/
+scripts/
+draw/
+
+# Test files
+test_*.py
+*_test.py
+*_debug.log
+auto_reason_debug.log
+
+# Local development settings
+local_settings.py
+
+# Coverage reports
+htmlcov/
+.tox/
+.coverage
+.coverage.*
+.cache
+coverage.xml
+*.cover 
+.roo/system-prompt-architect
+.roo/system-prompt-ask
+.roo/system-prompt-code
+.roo/system-prompt-debug
+.roo/system-prompt-test
+memory-bank/activeContext.md
+memory-bank/decisionLog.md
+memory-bank/productContext.md
+memory-bank/progress.md
+.roomodes
+architecture_plan.md
+evaluation.db
+
+
+data/
+scripts/
+results/
+src/data/
+src/results/
+
+test.py
+
+draw/
